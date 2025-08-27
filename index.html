@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineers Learning Platform</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Engineers Learning</h1>
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h2>Welcome to Engineers Learning</h2>
+    <p>Your one-stop platform for online courses.</p>
+    <p>Get certified after completing 80% of course outcomes</p>
+  </section>
+
+  <section id="courses">
+    <h2>Our Courses</h2>
+    <div class="course-container">
+      
+      <!-- Web Development -->
+      <div class="course-card">
+        <h3>Web Development</h3>
+        <p>Learn HTML, CSS, JavaScript and build modern websites.</p>
+        <a href="webdev.html"><button>Enroll</button></a>
+      </div>
+
+      <!-- Data Structures -->
+      <div class="course-card">
+        <h3>Data Structures</h3>
+        <p>Master arrays, linked lists, stacks, queues and algorithms.</p>
+        <a href="datastructures.html"><button>Enroll</button></a>
+      </div>
+
+      <!-- Machine Learning -->
+      <div class="course-card">
+        <h3>Machine Learning</h3>
+        <p>Dive into ML models, Python, and AI applications.</p>
+        <a href="ml.html"><button>Enroll</button></a>
+      </div>
+
+      <!-- Free C Programming -->
+      <div class="course-card">
+        <h3>C Programming</h3>
+        <p>FREE</p>
+        <a href="cprogramming.html"><button>Enroll</button></a>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Engineers Learning</p>
+  </footer>
+</body>
+</html>
